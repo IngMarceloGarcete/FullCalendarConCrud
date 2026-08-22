@@ -1,0 +1,1 @@
+Invoke-WebRequest "http://localhost/eventos/Home/procesarRecordatorios" -UseBasicParsing | Out-Null
